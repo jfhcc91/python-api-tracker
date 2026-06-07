@@ -12,7 +12,7 @@ try:
     data = response.json()
         
         # 3. Dig deep into the dictionary to grab the exact Euro price
-    bitcoinnn_price_eur = data["bitcoin"]["eur"]
+    bitcoin_price_eur = data["bitcoin"]["eur"]
         
     print("\n✅ Connection Successful!")
     print(f"Current Bitcoin Price: €{bitcoin_price_eur:,}")
